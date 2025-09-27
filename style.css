@@ -1,0 +1,53 @@
+main {
+    color: rgb(3, 102, 25);
+    text-align: center;
+}
+
+footer{
+ & .container-coluna-direita {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  /* top: 40%; */
+  /* right: 20px; */
+  left: 40%;
+  transform: translateY(-50%);
+  /* gap: 200px;  */
+  width: 100px;
+}
+
+    & .btn1 {
+        background-color: rgb(3, 102, 25);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: aliceblue;
+        top: 60%;
+        transform: translateY(150px);
+        left: 40%;
+    }
+    & .btn2 {
+        background-color: rgb(3, 102, 25);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: aliceblue;
+        top: 60%;
+        transform: translateY(420px);
+        left: 60%;
+    }
+    & .btn3 {
+        background-color: rgb(3, 102, 25);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: aliceblue;
+        top: 80%;
+        transform: translateY(700px);
+        left: 60%;
+    }
+
+    & .comercial {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 40%;
+        left: 5%;
+        transform: translateY(-50%);
+        gap: 5%; 
+    }
+}
